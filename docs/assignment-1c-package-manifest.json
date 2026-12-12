@@ -5,7 +5,7 @@
   "repository": "Rayhanson-Git/Harvey-Chowdhury-MTEC-4502",
   "base_commit": "acce77a829fd969570f34d9dda7f831424668ccc",
   "instructor_brief_sha": "5f2d1fe8dd04f4e7435c4f0163131c970bb40b16",
-  "submission_status": "Ready to submit; user review and Brightspace submission follow",
+  "submission_status": "Submitted to Brightspace",
   "merge_instruction": "Merge package contents into repository root. Replace only matching files; preserve existing folders and other files.",
   "manifest_note": "This new manifest is the 22nd package file. It is excluded from its own hash list to avoid a circular hash.",
   "verification": {

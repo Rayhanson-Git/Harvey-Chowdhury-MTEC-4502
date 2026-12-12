@@ -11,7 +11,7 @@ The current [Assignment 00 brief](https://github.com/entertainmenttechnology/Smi
 - [x] Create a customized README and navigation.
 - [x] Begin collecting portfolio links in an inventory.
 - [x] Create the remote personal repository and publish these files.
-  Repository: https://github.com/Rayhanson-Git/Harvey-Chowdhury-MTEC-4502 (private).
+  Repository: https://github.com/Rayhanson-Git/Harvey-Chowdhury-MTEC-4502 (public).
 - [x] Verify an initial commit on GitHub.
 - [x] Sign in to GitHub Desktop or another Git client on my own computer.
 - [x] Confirm the instructor can access the workspace URL.

@@ -3,7 +3,7 @@
 **Course:** MTEC 4502 Career and Portfolio Seminar  
 **Student:** Harvey Chowdhury  
 **Date:** October 7, 2026  
-**Status:** Ready to submit  
+**Status:** Submitted  
 **Due:** Week 4 in the current instructor brief; the dashboard retains the initial syllabus date with its source.
 
 ## Submission copy

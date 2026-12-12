@@ -116,7 +116,7 @@ When I used the word proofreading in the entries above, I meant that Donna read 
 
 I clarified my applied AI engineering direction, my contributor role in Tesseract, and my plans for a Rust retrieval system. Donna inspected the portfolio, repositories, contribution records, and course instructions, then assisted with research, writing, rubrics, charts, PDF layout, and repository organization.
 
-I corrected programming to level 2 and debugging to level 3. I requested simpler branding and removal of version and review notices. Four research records were saved to the shared Zotero collection with two-sentence annotations. The completed assignment is ready to submit. Brightspace submission has not been recorded.
+I corrected programming to level 2 and debugging to level 3. I requested simpler branding and removal of version and review notices. The shared Zotero collection contains four original sources and two supplemental sources, each with a two-sentence annotation. Assignment 1e was submitted to Brightspace.
 
 My Tesseract retrieval-freshness problem remains unresolved. The music video is completed but unpublished, and the Rust system is future work. Existing repository tests support the evidence record but were not rerun during this preparation.
 
@@ -132,4 +132,4 @@ I used Donna to consolidate the available earlier ideas, course work, résumé, 
 
 Donna helped develop the two-résumé comparison, refine the competency-to-evidence map, polish the wording and PDF formatting, and organize the final files. I supplied the specific employment corrections, chose the career direction and project priorities, and authorized the repository commit.
 
-[Final files and full collaboration log](../assignments/05-resume-cover-letter/README.md). Ready to submit; Brightspace upload has not been confirmed. Earlier entries are preserved as dated records.
+[Final files and full collaboration log](../assignments/05-resume-cover-letter/README.md). Submitted to Brightspace.

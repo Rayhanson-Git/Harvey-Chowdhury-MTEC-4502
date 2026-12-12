@@ -2,14 +2,12 @@
 
 **Harvey Chowdhury · MTEC 4502 · Dr. David B. Smith**  
 **Finalized:** November 15, 2026  
-**Status:** Submitted via GitHub — confirmed by Harvey on November 15, 2026.
+**Status:** Submitted to Brightspace.
 
 ## Submission files
 
 1. [Harvey_Chowdhury_Assignment_2_Resume.pdf](Harvey_Chowdhury_Assignment_2_Resume.pdf) — one-page résumé.
 2. [Harvey_Chowdhury_Assignment_2_Analysis.pdf](Harvey_Chowdhury_Assignment_2_Analysis.pdf) — two-paragraph résumé comparison on page 1, followed by the competency map, eight assessment rubrics, three development priorities, and workshop preparation.
-
-Harvey confirmed that there is no Brightspace submission entry and that [commit 3eba340](https://github.com/Rayhanson-Git/Harvey-Chowdhury-MTEC-4502/commit/3eba340fd6422813c4ac3a8a3f7f4dacac02a8e4) completes submission. No additional upload is needed. The one-page limit applies to the résumé; the comparative analysis remains two paragraphs.
 
 ## Editable files and process record
 
@@ -41,6 +39,8 @@ The final PDFs were checked for page count, readable layout, content consistency
 
 ## Assignment 4
 
-Cover-letter work remains deferred. This folder follows the course template and holds both assignments, but only Assignment 2 is finalized here.
+**Draft posted November 18, 2026** · [Cover letter](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/17) · [NEXT/NOW job posting](https://nextnowagency.com/careers/creative-technologist-ai) · [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04_Cover_Letter_Assignment.md)
+
+The letter targets the Creative Technologist AI position in Chicago. The draft contains 323 words. Replace the date placeholder, verify the one-page layout and include the job posting and a 150-word reflection on tailoring and revisions with the final letter.
 
 [Assignment map](../README.md) · [Portfolio](https://rayhanson.tech/)

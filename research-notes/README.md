@@ -42,12 +42,12 @@ Checked October 7, 2026. The shared Job sites collection contains 22 top-level s
 - [Current ratings and interpreted target data](../assignments/01-career-strategy/01c-integrating-visualization/data/skills-ratings.csv)
 - Platform sources: [Canva charts](https://www.canva.com/graphs/), [Canva pricing](https://www.canva.com/pricing/), [Miro pricing](https://miro.com/pricing/), and [draw.io](https://www.drawio.com/).
 
-The portfolio rebuild is the current project. U.S. job relevance, actual duties, experience level, and each opening's work-authorization conditions determine whether a discovered opportunity is useful. Saved search results and historical announcements are identified separately from verified employer evidence.
+U.S. job relevance, actual duties, experience level, and each opening's work-authorization conditions determine whether a discovered opportunity is useful. Saved search results and historical announcements are identified separately from verified employer evidence.
 
 
 ## Assignment 1e research
 
-[Four annotated sources and verified Zotero records](../assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/source-notes.md). All four are saved in the shared course collection.
+[Six annotated sources and verified Zotero records](../assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/source-notes.md). The shared collection contains four original sources and two supplemental sources.
 
 
 ## Assignment 2 résumé-comparison sources

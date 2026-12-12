@@ -1,6 +1,6 @@
 # Annotated research
 
-Four records are saved in my shared course Zotero collection with two-sentence annotations.
+Six records are saved in my shared course Zotero collection with two-sentence annotations.
 
 ### S1 - The Future of Jobs Report 2025 - Skills outlook
 

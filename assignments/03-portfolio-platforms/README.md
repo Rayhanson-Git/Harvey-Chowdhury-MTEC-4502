@@ -2,9 +2,7 @@
 
 Assignment 03 platform evaluation and selection notes.
 
-**Status:** Not started in this workspace.
-
-Add assignment drafts, supporting files, and revisions here. Check the current instructor brief before beginning.
+**Status:** In progress. [Platform selection and rationale](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) posted. The comparison matrix, 150-word justification, portfolio outline, 3–5 work samples and visual reference remain to be assembled.
 
 [Assignment map](../README.md) · [Dashboard](../../docs/dashboard.md)
 

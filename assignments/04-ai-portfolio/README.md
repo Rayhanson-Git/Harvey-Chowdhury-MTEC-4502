@@ -2,9 +2,7 @@
 
 Assignment 06 portfolio development, presentation experiments, and pitch materials. This folder name is retained from the instructor template.
 
-**Status:** Not started in this workspace.
-
-Add assignment drafts, supporting files, and revisions here. Check the current instructor brief before beginning.
+**Status:** In progress. [Portfolio](https://rayhanson.tech/) published and eight peer reviews posted. The [portfolio discussion](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) still needs the self-evaluation and feedback response.
 
 [Assignment map](../README.md) · [Dashboard](../../docs/dashboard.md)
 

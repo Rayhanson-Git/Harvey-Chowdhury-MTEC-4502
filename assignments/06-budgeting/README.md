@@ -10,7 +10,7 @@ Add assignment drafts, supporting files, and revisions here. Check the current i
 
 ## Instructor instructions and resources
 
-- [05 · Budgeting instructions](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/05_Budgeting_as_Professional_Practice.md)
+- [05 · Budgeting as Professional Practice, revised brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/05_Budgeting_as_%5Brofessional_Proactice_v2.md)
 
 Read the current brief before starting; newer instructor announcements take priority. These links lead to the instructor’s files so updates remain visible.
 

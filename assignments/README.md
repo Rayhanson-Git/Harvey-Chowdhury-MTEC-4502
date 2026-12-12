@@ -1,29 +1,34 @@
 # Assignments
 
-The first five folder names follow the instructor’s Student Work Template exactly. Folder numbers are organizational labels and do not consistently match assignment numbers. use the mapping below.
+Folder numbers follow the student workspace template. Use the assignment numbers below to find each deliverable.
 
 | Folder | Assignment mapping |
 | :--- | :--- |
-| [Career strategy](01-career-strategy/README.md) | Separate section folders for Assignments 1a-1f and the combined framework package. |
+| [Career strategy](01-career-strategy/README.md) | Assignments 1a–1f and the separate final strategic plan. |
 | [Career visualization](02-career-visualization/README.md) | Template folder with a link to the dedicated Part 1c workspace. |
 | [Portfolio platforms](03-portfolio-platforms/README.md) | Assignment 03 platform evaluation and selection notes. |
 | [Portfolio development](04-ai-portfolio/README.md) | Assignment 06 portfolio development, presentation experiments, and pitch materials. This folder name is retained from the instructor template. |
-| [Résumé and cover letter](05-resume-cover-letter/README.md) | Assignment 02 final résumé and analysis; Assignment 04 cover-letter workspace. |
+| [Résumé and cover letter](05-resume-cover-letter/README.md) | Assignment 2 résumé and analysis, plus the Assignment 4 cover letter. |
 | [Budgeting](06-budgeting/README.md) | Assignment 05 budgeting reflection and standalone artifact. This is an additional folder to accommodate the budgeting assignment. |
-
-Assignment 00 documentation is in the [setup checklist](../docs/setup-checklist.md). No later assignment is marked completed or submitted by creating its folder.
 
 ## Current deliverables
 
 | Assignment | Files | Status |
 | :--- | :--- | :--- |
+| 00 · Workspace setup | [Setup checklist](../docs/setup-checklist.md) | Submitted to Brightspace |
 | 1a · Reflective essay | [Assignment 1a folder](01-career-strategy/01a-reflective-essay-draft/README.md) | Submitted to Brightspace |
 | 1b · Strategic framework and gap analysis | [Final PDF, Markdown, and Word](01-career-strategy/01b-strategic-framework-and-job-market-gap-analysis/README.md) | Submitted to Brightspace |
-| 1c · Career visualization | [Submission PDF, editable files, visuals, and evidence](01-career-strategy/01c-integrating-visualization/README.md) | Submitted to Brightspace, confirmed by Harvey |
-| 1d - Career futures | [Submitted files](01-career-strategy/01d-ai-collaboration-and-career-futures/README.md) | Submitted to Brightspace, confirmed by Harvey |
-| 1e - Future modeling | [Assignment](01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) | Submitted to Brightspace, confirmed by Harvey November 11 |
-| 1f - Cumulative reflection | [Optional supplement](01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Completed, optional (retired component) |
-| 2 - Résumé Development & Analysis | [Final résumé, analysis and Donna collaboration log](05-resume-cover-letter/README.md) | Submitted via GitHub; confirmed by Harvey November 15 |
+| 1c · Career visualization | [Submission PDF, editable files, visuals, and evidence](01-career-strategy/01c-integrating-visualization/README.md) | Submitted to Brightspace |
+| 1d - Career futures | [Submitted files](01-career-strategy/01d-ai-collaboration-and-career-futures/README.md) | Submitted to Brightspace |
+| 1e - Future modeling | [Assignment](01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) | Submitted to Brightspace |
+| 1f · Critical reflection | [Submitted files](01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted to Brightspace |
+| 1 Final · Strategic plan | [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Not started |
+| 2 · Résumé development | [Résumé and analysis](05-resume-cover-letter/README.md) | Submitted to Brightspace |
+| 3 · Portfolio platforms | [Platform selection](03-portfolio-platforms/README.md) | In progress |
+| 4 · Cover letter | [NEXT/NOW letter](05-resume-cover-letter/README.md#assignment-4) | Draft complete · Posted November 18 |
+| 4A · Elevator pitch and single slide | [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) | Not started |
+| 5 · Professional budget | [Budget and reflection](06-budgeting/README.md) | Not started |
+| 6 · Portfolio and presentation | [Portfolio](04-ai-portfolio/README.md) | In progress |
 
 See the [dashboard](../docs/dashboard.md) for next actions and the submission record.
 
@@ -35,8 +40,6 @@ See the [dashboard](../docs/dashboard.md) for next actions and the submission re
 - [Course resources](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/tree/main/resources)
 - [Lecture materials](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/tree/main/course-materials)
 - [Student Work Template](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/student-work/STUDENT-FOLDER-TEMPLATE.md)
-- [Submission forms](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/issues/new/choose)
-- [Submitted Issues](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/issues)
 - [Brightspace](https://brightspace.cuny.edu/)
 
 ## Assignment 00
@@ -47,4 +50,4 @@ See the [dashboard](../docs/dashboard.md) for next actions and the submission re
 
 ## Local workflow
 
-After each assignment session, save drafts and revisions in the mapped folder, commit and push authorized changes, update the dashboard based on verified progress, and share a change summary with review links. Record a submission URL separately after formal submission.
+Keep drafts and revisions in the mapped folder. Update the dashboard and submission record when each assignment is submitted.

@@ -4,9 +4,9 @@ The complete submission copy is [Harvey Chowdhury Assignment 1c](../assignments/
 
 ## Review and submission
 
-1. Review the PDF, especially the current ratings and interpreted targets, portfolio focus, and resource constraints.
-2. If accepted, submit the complete PDF through the corresponding Brightspace Assignment 1c link. Use the [skills chart PNG](../assignments/01-career-strategy/01c-integrating-visualization/visuals/Harvey_Chowdhury_Skills_Gap_Chart.png) and [SWOT PNG](../assignments/01-career-strategy/01c-integrating-visualization/visuals/Harvey_Chowdhury_SWOT_Matrix.png) if image files are requested.
-3. Keep the package as an archive of the assignment and repository updates. If restoring the files manually, merge its contents into the existing repository root and review only the matching files.
+The complete PDF was submitted through Brightspace. Separate images include the [skills chart PNG](../assignments/01-career-strategy/01c-integrating-visualization/visuals/Harvey_Chowdhury_Skills_Gap_Chart.png) and [SWOT PNG](../assignments/01-career-strategy/01c-integrating-visualization/visuals/Harvey_Chowdhury_SWOT_Matrix.png).
+
+Keep the package as an archive of the assignment and repository updates. If restoring the files manually, merge its contents into the existing repository root and review only the matching files.
 
 **Merge folders and replace only matching files. Do not replace or delete an entire repository folder.** Assignments 00, 1a, and 1b and the future placeholders remain in the existing repository. The package contains only new or updated files for this work.
 
@@ -20,7 +20,7 @@ The complete submission copy is [Harvey Chowdhury Assignment 1c](../assignments/
 - Collaboration log with only the explicitly approved activity list
 - This guide and the [package manifest](assignment-1c-package-manifest.json)
 
-The updates were prepared against GitHub main commit `acce77a829fd969570f34d9dda7f831424668ccc`. The existing manual README wording and earlier collaboration-log entries are preserved. The assignment files and repository updates are organized for the authorized GitHub commit; Brightspace submission uses the complete PDF.
+The package was prepared against commit `acce77a829fd969570f34d9dda7f831424668ccc`.
 
 ## Verification record
 

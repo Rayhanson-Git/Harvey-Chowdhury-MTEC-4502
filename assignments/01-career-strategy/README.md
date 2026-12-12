@@ -1,6 +1,6 @@
 # Career strategy - Assignment 1
 
-**Current instruction map, checked November 11, 2026.** The uploaded archive uses older numbering. Follow the current briefs below.
+[Assignment 1 overview](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01_Career_Strategy_Master_Overview.md)
 
 | Part | Current component | Progress |
 | --- | --- | --- |
@@ -9,9 +9,8 @@
 | 1c | [Integrating visualization](01c-integrating-visualization/README.md) | Submitted |
 | 1d | [AI Collaboration and Career Futures](01d-ai-collaboration-and-career-futures/README.md) | Submitted |
 | 1e | [Future modeling and recursive competency mapping](01e-future-modeling-and-adaptive-planning/README.md) | Submitted |
-| 1f | [Cumulative collaboration reflection](01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Completed, optional (retired component) |
-
-Submitted states follow Harvey's confirmations. Harvey confirmed the Assignment 1e Brightspace upload on November 11, 2026.
+| 1f | [Cumulative collaboration reflection](01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted |
+| 1 Final | [Strategic Plan and Adaptive Career Roadmap](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Not started |
 
 ## Current source links
 

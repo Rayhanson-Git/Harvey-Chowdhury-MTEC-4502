@@ -24,4 +24,4 @@ https://github.com/Rayhanson-Git/Harvey-Chowdhury-MTEC-4502
 
 The initial inventory includes links to Gesture Particles, Virtual Theremin, Neon Orbit Arcade, and RayBits Gaming. The workspace includes locations for project files, images, videos, drafts, and notes. Final portfolio selection and asset collection are in progress.
 
-This repository is private. Harvey confirmed instructor access on October 7, 2026; research setup is recorded in the [setup checklist](setup-checklist.md).
+This repository is public. Harvey confirmed instructor access on October 7, 2026; research setup is recorded in the [setup checklist](setup-checklist.md).

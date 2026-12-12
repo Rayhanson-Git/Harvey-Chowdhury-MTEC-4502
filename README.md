@@ -18,13 +18,11 @@ This repository records my course work, project evidence, career decisions, and 
 
 **Instructor:** Dr. David B. Smith · **Expected graduation:** May 2028
 
-## Current assignment
+## Coursework
 
-**Assignment 2 — Submitted via GitHub on November 15, 2026.** The final one-page résumé and analysis incorporate my current project evidence and confirmed work responsibilities.
+Assignments 00, 1A–1F and [2](assignments/05-resume-cover-letter/README.md) are submitted. The [final strategic plan](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) is a separate assignment.
 
-[Final PDFs and editable sources](assignments/05-resume-cover-letter/README.md) · [Donna collaboration log](assignments/05-resume-cover-letter/Harvey_Chowdhury_Assignment_2_Collaboration_Log.md)
-
-Assignments 1A–1E are recorded as submitted based on my confirmations. Assignment 1F remains a completed optional supplement. Harvey confirmed that the GitHub commit completes Assignment 2; there is no separate Brightspace submission entry. [Submission commit](https://github.com/Rayhanson-Git/Harvey-Chowdhury-MTEC-4502/commit/3eba340fd6422813c4ac3a8a3f7f4dacac02a8e4).
+[Assignment map](assignments/README.md) · [Portfolio selection](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) · [NEXT/NOW cover letter](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/17)
 
 ## Selected evidence
 
@@ -49,7 +47,7 @@ Assignments 1A–1E are recorded as submitted based on my confirmations. Assignm
 | [Course index](docs/course-index.md) | Instruction versions and source links |
 | [Research](research-notes/README.md) | Source notes and Zotero status |
 | [Collaboration record](reflections/ai-collaboration-log.md) | Documented tools, decisions, and contributions |
-| [Instructor expectations](docs/instructor-expectations.md) | Course requirements and reported permissions |
+| [Instructor expectations](docs/instructor-expectations.md) | Course requirements |
 | [Portfolio experiments](portfolio-experiments/README.md) | Presentation studies and case-study planning |
 | [Setup checklist](docs/setup-checklist.md) | Course workspace setup |
 
