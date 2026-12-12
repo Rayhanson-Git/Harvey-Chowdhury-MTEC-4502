@@ -22,7 +22,7 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | 1d - Career futures | [Submitted files](01-career-strategy/01d-ai-collaboration-and-career-futures/README.md) | Submitted to Brightspace |
 | 1e - Future modeling | [Assignment](01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) | Submitted to Brightspace |
 | 1f · Critical reflection | [Submitted files](01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted to Brightspace |
-| 1 Final · Strategic plan | [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Not started |
+| 1 Final · Strategic plan | [Final PDF](01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) and [assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Ready to submit |
 | 2 · Résumé development | [Résumé and analysis](05-resume-cover-letter/README.md) | Submitted to Brightspace |
 | 3 · Portfolio platforms | [Platform selection](03-portfolio-platforms/README.md) | In progress |
 | 4 · Cover letter | [NEXT/NOW letter](05-resume-cover-letter/README.md#assignment-4) | Draft complete · Posted November 18 |
