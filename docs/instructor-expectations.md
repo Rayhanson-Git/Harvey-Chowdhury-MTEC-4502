@@ -6,7 +6,7 @@ Requirements drawn from the course materials.
 | :--- | :--- | :--- |
 | Maintain a separate personal workspace | Assignment 00 | Separate repository package |
 | Follow the Student Work Template | Student Work Template | All listed folders retained |
-| Submit formal assignments through Brightspace | Current Assignment 00 brief, checked October 7, 2026 | Assignments 00, 1a–1f and 2 submitted |
+| Submit formal assignments through Brightspace | Current Assignment 00 brief, checked October 7, 2026 | Assignments 00, 1a–1f, 1 Final and 2 submitted |
 | Begin a portfolio inventory | Assignment 00 | Nine published case studies plus contribution and planned-work records |
 | Use Zotero Desktop and Connector | Assignment 00 | Setup checks complete. shared library and four Assignment 1b sources verified |
 | Join Discord and set up shared Zotero access in class 2 | Current Assignment 00 | Reflected in setup checklist |

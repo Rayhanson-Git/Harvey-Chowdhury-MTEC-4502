@@ -11,7 +11,7 @@
 | 1d · AI Collaboration and Career Futures | Sep 30 | Evidence summary, 400–600-word analysis, two scenarios and framework decision | Evidence tracing, substantive follow-ups, scenario assumptions, verified observation and reasoned decision | Submitted | [Career futures](../assignments/01-career-strategy/01d-ai-collaboration-and-career-futures/README.md) |
 | 1e · Future Modeling and Adaptive Planning | Week 6 | 500–750-word synthesis, three charts, 18 rubrics and an action plan | Observable competencies, source evidence, recursive analysis and growth actions | Submitted | [Competency maps and plan](../assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) |
 | 1f · Critical reflection | Week 6 | Process record and 400–600-word reflection | Evidence, limitations and personal judgment | Submitted | [Reflection](../assignments/01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) |
-| 1 Final · Strategic plan | Final submission | One document, typically 1,000–1,500 words | Career direction, evidence, realistic actions and adaptation | Ready to submit | [Final PDF](../assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) for the dedicated Brightspace submission |
+| 1 Final · Strategic plan | Final submission | One document, typically 1,000–1,500 words | Career direction, evidence, realistic actions and adaptation | Submitted | [Final PDF](../assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) |
 | 2 · Résumé development | Weeks 6–7 | One-page résumé and two-example analysis | Clear, relevant experience and measurable growth priorities | Submitted | [Résumé and analysis](../assignments/05-resume-cover-letter/README.md) |
 | 3 · Portfolio platforms | Weeks 7–8 | Compare 3–5 platforms, justify the selection and outline the site | Audience fit, cost, control and media support | In progress | [Complete the matrix and outline](../assignments/03-portfolio-platforms/README.md) |
 | 4 · Cover letter | Nov 18 draft | One page, 300–400 words, target opportunity and 150-word reflection | Role-specific evidence and professional presentation | Draft complete | [Finalize the NEXT/NOW letter and reflection](../assignments/05-resume-cover-letter/README.md#assignment-4) |
@@ -38,3 +38,4 @@
 | 1d | October 14 | Brightspace |
 | 1e | November 11 | Brightspace |
 | 1f and 2 | Confirmed by December 12 | Brightspace |
+| 1 Final | Confirmed by December 12 | Brightspace |

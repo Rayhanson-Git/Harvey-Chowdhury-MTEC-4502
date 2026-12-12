@@ -10,7 +10,7 @@
 | 1d | [AI Collaboration and Career Futures](01d-ai-collaboration-and-career-futures/README.md) | Submitted |
 | 1e | [Future modeling and recursive competency mapping](01e-future-modeling-and-adaptive-planning/README.md) | Submitted |
 | 1f | [Cumulative collaboration reflection](01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted |
-| 1 Final | [Strategic Plan and Adaptive Career Roadmap](01-final-strategic-plan/Assignment_1_Final.pdf) | Ready to submit |
+| 1 Final | [Strategic Plan and Adaptive Career Roadmap](01-final-strategic-plan/Assignment_1_Final.pdf) | Submitted |
 
 ## Assignment 1 Final
 
