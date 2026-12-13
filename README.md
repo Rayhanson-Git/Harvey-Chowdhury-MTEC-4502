@@ -6,7 +6,7 @@
 
 **Harvey Chowdhury · MTEC 4502 · City Tech · Fall 2026**
 
-[Live portfolio](https://rayhanson.tech/) · [Assignment 2](assignments/05-resume-cover-letter/README.md) · [Assignment 1e](assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) · [Course dashboard](docs/dashboard.md) · [Project inventory](portfolio-materials/INVENTORY.md)
+[Live portfolio](https://rayhanson.tech/) · [Assignment 2](assignments/05-resume-cover-letter/README.md) · [Assignment 1e](assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) · [Course dashboard](docs/dashboard.md) · [Project inventory](portfolio-materials/INVENTORY.pdf)
 
 </div>
 
@@ -36,7 +36,7 @@ Assignments 00, 1A–1F, [2](assignments/05-resume-cover-letter/README.md) and [
 | Generative visuals | [Neon Orbit Arcade](https://rayhanson.tech/projects/neon-orbit/) · [Orbit Playground](https://rayhanson.tech/projects/orbit-playground/) | Interactive motion and creative coding |
 | Audio storytelling | [Studio Apartment Evening](https://rayhanson.tech/projects/studio-apartment-evening/) | A documented 3:06 multitrack sound piece |
 
-[Full inventory and evidence limits](portfolio-materials/INVENTORY.md) · [Skills and project map](docs/skills-and-projects.md)
+[Full inventory and evidence limits](portfolio-materials/INVENTORY.pdf) · [Skills and project map](docs/skills-and-projects.pdf)
 
 ## Find your way
 
@@ -47,9 +47,9 @@ Assignments 00, 1A–1F, [2](assignments/05-resume-cover-letter/README.md) and [
 | [Course index](docs/course-index.md) | Instruction versions and source links |
 | [Research](research-notes/README.md) | Source notes and Zotero status |
 | [Collaboration record](reflections/ai-collaboration-log.md) | Documented tools, decisions, and contributions |
-| [Instructor expectations](docs/instructor-expectations.md) | Course requirements |
+| [Instructor expectations](docs/instructor-expectations.pdf) | Course requirements |
 | [Portfolio experiments](portfolio-experiments/README.md) | Presentation studies and case-study planning |
-| [Setup checklist](docs/setup-checklist.md) | Course workspace setup |
+| [Setup checklist](docs/setup-checklist.pdf) | Course workspace setup |
 
 ## Next development direction
 

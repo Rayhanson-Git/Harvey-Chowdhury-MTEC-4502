@@ -9,10 +9,8 @@
 1. [Harvey_Chowdhury_Assignment_2_Resume.pdf](Harvey_Chowdhury_Assignment_2_Resume.pdf) — one-page résumé.
 2. [Harvey_Chowdhury_Assignment_2_Analysis.pdf](Harvey_Chowdhury_Assignment_2_Analysis.pdf) — two-paragraph résumé comparison on page 1, followed by the competency map, eight assessment rubrics, three development priorities, and workshop preparation.
 
-## Editable files and process record
+## Process record
 
-- [Résumé Markdown](Harvey_Chowdhury_Assignment_2_Resume.md)
-- [Analysis Markdown](Harvey_Chowdhury_Assignment_2_Analysis.md)
 - [Donna collaboration log](Harvey_Chowdhury_Assignment_2_Collaboration_Log.md)
 - [Research sources and Zotero records](sources.json)
 - [Course dashboard](../../docs/dashboard.md)

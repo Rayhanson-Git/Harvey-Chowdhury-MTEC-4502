@@ -15,10 +15,10 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 
 | Assignment | Files | Status |
 | :--- | :--- | :--- |
-| 00 · Workspace setup | [Setup checklist](../docs/setup-checklist.md) | Submitted to Brightspace |
+| 00 · Workspace setup | [Setup checklist](../docs/setup-checklist.pdf) | Submitted to Brightspace |
 | 1a · Reflective essay | [Assignment 1a folder](01-career-strategy/01a-reflective-essay-draft/README.md) | Submitted to Brightspace |
-| 1b · Strategic framework and gap analysis | [Final PDF, Markdown, and Word](01-career-strategy/01b-strategic-framework-and-job-market-gap-analysis/README.md) | Submitted to Brightspace |
-| 1c · Career visualization | [Submission PDF, editable files, visuals, and evidence](01-career-strategy/01c-integrating-visualization/README.md) | Submitted to Brightspace |
+| 1b · Strategic framework and gap analysis | [Final PDF](01-career-strategy/01b-strategic-framework-and-job-market-gap-analysis/README.md) | Submitted to Brightspace |
+| 1c · Career visualization | [Submission PDF, visuals and evidence](01-career-strategy/01c-integrating-visualization/README.md) | Submitted to Brightspace |
 | 1d - Career futures | [Submitted files](01-career-strategy/01d-ai-collaboration-and-career-futures/README.md) | Submitted to Brightspace |
 | 1e - Future modeling | [Assignment](01-career-strategy/01e-future-modeling-and-adaptive-planning/README.md) | Submitted to Brightspace |
 | 1f · Critical reflection | [Submitted files](01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted to Brightspace |
@@ -45,8 +45,8 @@ See the [dashboard](../docs/dashboard.md) for next actions and the submission re
 ## Assignment 00
 
 - [Workspace and research setup instructions](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/00_Course_Workspace_and_Research_Setup.md)
-- [Personal setup checklist](../docs/setup-checklist.md)
-- [Submission draft](../docs/submission-draft.md)
+- [Personal setup checklist](../docs/setup-checklist.pdf)
+- [Submission draft](../docs/submission-draft.pdf)
 
 ## Local workflow
 

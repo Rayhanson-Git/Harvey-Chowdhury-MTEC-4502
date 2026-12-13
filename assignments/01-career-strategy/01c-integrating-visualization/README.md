@@ -9,8 +9,6 @@
 ## Submission copy
 
 - [Complete PDF with written analysis and both visuals](Harvey_Chowdhury_Assignment_1c.pdf)
-- [Editable Word document](Harvey_Chowdhury_Assignment_1c.docx)
-- [Editable Markdown copy](Harvey_Chowdhury_Assignment_1c.md)
 
 The PDF is the complete review and submission copy. Both diagrams are embedded, and separate PNG images are available if the Brightspace assignment needs image files. Formal submission uses the corresponding Brightspace Assignment 1c link.
 
@@ -44,4 +42,4 @@ Open the `.drawio` file in the free [draw.io editor](https://app.diagrams.net/).
 - [Shared Zotero library](https://www.zotero.org/groups/6416274/mtec4502/library)
 - [Harvey Chowdhury collection](https://www.zotero.org/groups/6416274/mtec4502/collections/XT52TX5I)
 
-[All Assignment 1 parts](../README.md) · [Assignment map](../../README.md) · [Course dashboard](../../../docs/dashboard.md) · [Package guide](../../../docs/assignment-1c-package-guide.md) · [Main README](../../../README.md)
+[All Assignment 1 parts](../README.md) · [Assignment map](../../README.md) · [Course dashboard](../../../docs/dashboard.md) · [Package guide](../../../docs/assignment-1c-package-guide.pdf) · [Main README](../../../README.md)

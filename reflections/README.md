@@ -6,6 +6,6 @@ Keep dated critique notes and revision decisions here. Assignment-specific deliv
 | :--- | :--- | :--- | :--- | :--- |
 | No feedback recorded | — | — | — | — |
 
-[Instructor expectations](../docs/instructor-expectations.md)
+[Instructor expectations](../docs/instructor-expectations.pdf)
 
 [Collaboration log](ai-collaboration-log.md) — maintained manually by Harvey.

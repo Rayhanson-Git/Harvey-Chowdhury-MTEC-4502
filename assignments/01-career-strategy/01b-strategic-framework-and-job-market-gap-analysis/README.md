@@ -11,8 +11,6 @@
 ## Final files
 
 - [Assignment 1b PDF](Harvey_Chowdhury_Assignment_1b.pdf)
-- [Editable Markdown](Harvey_Chowdhury_Assignment_1b.md)
-- [Editable Word document](Harvey_Chowdhury_Assignment_1b.docx)
 
 **Status:** Submitted to Brightspace. Repository files are uploaded.
 

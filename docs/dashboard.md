@@ -4,7 +4,7 @@
 
 | Assignment | Due date or checkpoint | Requirements | Rubric targets | Progress | Files or next step |
 | --- | --- | --- | --- | --- | --- |
-| 00 · Workspace setup | Sep 2 | Required folder structure, research tools, course access, portfolio inventory and Brightspace submission | Accessible workspace link and completed setup checklist | Submitted | [Setup checklist](setup-checklist.md) |
+| 00 · Workspace setup | Sep 2 | Required folder structure, research tools, course access, portfolio inventory and Brightspace submission | Accessible workspace link and completed setup checklist | Submitted | [Setup checklist](setup-checklist.pdf) |
 | 1a · Reflective essay | Sep 9 | 750–1,000 words and four required sections | Required headings, personal reflection, strengths/gaps, and initial 1-3 year strategy | Submitted | [Essay](../assignments/01-career-strategy/01a-reflective-essay-draft/Harvey_Chowdhury_Assignment_1a.pdf) |
 | 1b · Strategic framework | Sep 16 | 750–1,000 words plus tables and 3–5 job listings saved in Zotero | Job comparison, skills gaps, constraints and goals through graduation | Submitted | [Framework](../assignments/01-career-strategy/01b-strategic-framework-and-job-market-gap-analysis/README.md) |
 | 1c · Visualization | Sep 23 | Job-site analysis, tool comparison, SWOT, skills chart and reflection | 22 site reviews and two labeled visuals grounded in employer evidence | Submitted | [Analysis and visuals](../assignments/01-career-strategy/01c-integrating-visualization/README.md) |
@@ -32,7 +32,7 @@
 
 | Assignment | Confirmation record | Location |
 | --- | --- | --- |
-| 00 | [Setup checklist](setup-checklist.md) | Brightspace |
+| 00 | [Setup checklist](setup-checklist.pdf) | Brightspace |
 | 1a and 1b | October 7 | Brightspace |
 | 1c | October 12 | Brightspace |
 | 1d | October 14 | Brightspace |

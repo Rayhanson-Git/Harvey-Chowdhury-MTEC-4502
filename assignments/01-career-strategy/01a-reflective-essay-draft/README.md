@@ -11,7 +11,6 @@
 ## Final essay
 
 - [Final PDF](Harvey_Chowdhury_Assignment_1a.pdf)
-- [Editable essay](Harvey_Chowdhury_Assignment_1a.md)
 
 **Updated:** October 7, 2026  
 **Length:** 930 words  

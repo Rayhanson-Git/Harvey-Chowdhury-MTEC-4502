@@ -19,7 +19,7 @@ Required and preferred criteria are distinguished in the comparison. Amazon is a
 
 ## Research setup
 
-Install Zotero Desktop and Connector, open a personal library, and save one test source using the Connector. The live Assignment 00 brief says shared-directory setup takes place in class 2. Completion is tracked in the [setup checklist](../docs/setup-checklist.md).
+Install Zotero Desktop and Connector, open a personal library, and save one test source using the Connector. The live Assignment 00 brief says shared-directory setup takes place in class 2. Completion is tracked in the [setup checklist](../docs/setup-checklist.pdf).
 
 ## Source-note template
 
@@ -47,7 +47,7 @@ U.S. job relevance, actual duties, experience level, and each opening's work-aut
 
 ## Assignment 1e research
 
-[Six annotated sources and verified Zotero records](../assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/source-notes.md). The shared collection contains four original sources and two supplemental sources.
+[Six annotated sources and verified Zotero records](../assignments/01-career-strategy/01e-future-modeling-and-adaptive-planning/source-notes.pdf). The shared collection contains four original sources and two supplemental sources.
 
 
 ## Assignment 2 résumé-comparison sources
