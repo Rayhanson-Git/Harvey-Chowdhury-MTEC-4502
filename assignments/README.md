@@ -9,7 +9,7 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | [Portfolio platforms](03-portfolio-platforms/README.md) | Assignment 03 platform evaluation and selection notes. |
 | [Portfolio development](04-ai-portfolio/README.md) | Assignment 06 portfolio development, presentation experiments, and pitch materials. This folder name is retained from the instructor template. |
 | [Résumé and cover letter](05-resume-cover-letter/README.md) | Assignment 2 résumé and analysis, plus the Assignment 4 cover letter. |
-| [Budgeting](06-budgeting/README.md) | Assignment 05 budgeting reflection and standalone artifact. This is an additional folder to accommodate the budgeting assignment. |
+| [Budgeting](06-budgeting/README.md) | Assignment 05 · Enigma MCP testing budget and resource trade-off reflection. |
 
 ## Current deliverables
 
@@ -27,7 +27,7 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | 3 · Portfolio platforms | [Platform evaluation and portfolio outline](03-portfolio-platforms/Assignment_3.pdf) | Submitted |
 | 4 · Cover letter | [NEXT/NOW cover letter and reflection](05-resume-cover-letter/README.md#assignment-4) | Submitted to Brightspace |
 | 4A · Elevator pitch and single slide | [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) | Not started |
-| 5 · Professional budget | [Budget and reflection](06-budgeting/README.md) | Not started |
+| 5 · Professional budget | [Budget and reflection](06-budgeting/README.md) | Submitted on GitHub |
 | 6 · Portfolio and presentation | [Portfolio](04-ai-portfolio/README.md) | In progress |
 
 See the [dashboard](../docs/dashboard.md) for next actions and the submission record.

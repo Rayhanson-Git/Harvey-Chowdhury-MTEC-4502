@@ -16,7 +16,7 @@
 | 3 · Portfolio platforms | Weeks 7–8 | Compare 3–5 platforms, justify the selection and outline the site | Audience fit, cost, control and media support | Submitted | [Platform evaluation and portfolio outline](../assignments/03-portfolio-platforms/Assignment_3.pdf) |
 | 4 · Cover letter | Nov 18 draft | One page, 300–400 words, target opportunity and 150-word reflection | Role-specific evidence and professional presentation | Submitted | [NEXT/NOW cover letter and reflection](../assignments/05-resume-cover-letter/README.md#assignment-4) |
 | 4A · Elevator pitch | As scheduled | 30 seconds and one slide | Audience, value, proof and next step | Not started | [Prepare the pitch and slide](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) |
-| 5 · Budget | Dec 2 | Resource budget and 300–500-word reflection | Research, calculations, scenario testing and trade-offs | Not started | [Choose a scenario](../assignments/06-budgeting/README.md) |
+| 5 · Budget | Dec 2 | Resource budget and 300–500-word reflection | Research, calculations, scenario testing and trade-offs | Submitted | [Enigma MCP budget and reflection](../assignments/06-budgeting/README.md) |
 | 6 · Portfolio | Dec 16 | Public portfolio URL and 3–5-minute live pitch | Role, process, tools, results and professional direction | In progress | [Finish the portfolio and prepare the presentation](../assignments/04-ai-portfolio/README.md) |
 
 ## Portfolio checkpoints
@@ -41,3 +41,4 @@
 | 1 Final | Confirmed by December 12 | Brightspace |
 | 3 | [Final PDF](../assignments/03-portfolio-platforms/Assignment_3.pdf) · December 13 | Brightspace |
 | 4 | [Cover letter and reflection](../assignments/05-resume-cover-letter/README.md#assignment-4) · Confirmed December 13 | Brightspace |
+| 5 | [Budget workbook](../assignments/06-budgeting/Assignment_5_Enigma_Budget.xlsx) · [Reflection](../assignments/06-budgeting/Assignment_5_Reflection.pdf) · December 13 | GitHub only |
