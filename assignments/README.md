@@ -7,7 +7,7 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | [Career strategy](01-career-strategy/README.md) | Assignments 1a–1f and the separate final strategic plan. |
 | [Career visualization](02-career-visualization/README.md) | Template folder with a link to the dedicated Part 1c workspace. |
 | [Portfolio platforms](03-portfolio-platforms/README.md) | Assignment 03 platform evaluation and selection notes. |
-| [Portfolio development](04-ai-portfolio/README.md) | Assignment 06 portfolio development, presentation experiments, and pitch materials. This folder name is retained from the instructor template. |
+| [Portfolio and presentations](04-ai-portfolio/README.md) | Assignment 4A elevator pitch slide and Assignment 6 online portfolio. |
 | [Résumé and cover letter](05-resume-cover-letter/README.md) | Assignment 2 résumé and analysis, plus the Assignment 4 cover letter. |
 | [Budgeting](06-budgeting/README.md) | Assignment 05 · Enigma MCP testing budget and resource trade-off reflection. |
 
@@ -26,9 +26,9 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | 2 · Résumé development | [Résumé and analysis](05-resume-cover-letter/README.md) | Submitted to Brightspace |
 | 3 · Portfolio platforms | [Platform evaluation and portfolio outline](03-portfolio-platforms/Assignment_3.pdf) | Submitted |
 | 4 · Cover letter | [NEXT/NOW cover letter and reflection](05-resume-cover-letter/README.md#assignment-4) | Submitted to Brightspace |
-| 4A · Elevator pitch and single slide | [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) | Not started |
+| 4A · Elevator pitch and single slide | [Enigma introduction (PDF)](04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) | Slide submitted to Brightspace. Live pitch pending. |
 | 5 · Professional budget | [Budget and reflection](06-budgeting/README.md) | Submitted on GitHub |
-| 6 · Portfolio and presentation | [Portfolio](04-ai-portfolio/README.md) | In progress |
+| 6 · Portfolio and presentation | [Live site](https://rayhanson.tech/) and [portfolio discussion](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) | URL submitted to Brightspace. Live walkthrough pending. |
 
 See the [dashboard](../docs/dashboard.md) for next actions and the submission record.
 

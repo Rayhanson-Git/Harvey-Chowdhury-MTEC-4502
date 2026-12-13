@@ -20,7 +20,9 @@ This repository records my course work, project evidence, career decisions, and 
 
 ## Coursework
 
-Assignments 00, 1A–1F, [2](assignments/05-resume-cover-letter/README.md), [3](assignments/03-portfolio-platforms/Assignment_3.pdf), [4](assignments/05-resume-cover-letter/README.md#assignment-4) and [5](assignments/06-budgeting/README.md) are submitted. [Assignment 1 Final](assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) was submitted separately through Brightspace.
+I submitted Assignments 00, 1A–1F, [1 Final](assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf), [2](assignments/05-resume-cover-letter/README.md), [3](assignments/03-portfolio-platforms/Assignment_3.pdf), [4](assignments/05-resume-cover-letter/README.md#assignment-4) and [5](assignments/06-budgeting/README.md).
+
+I also submitted the [4A elevator pitch slide](assignments/04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) and [Assignment 6 portfolio URL](https://rayhanson.tech/) on Brightspace. I’ll introduce my work in 30 seconds and present [Enigma MCP](https://rayhanson.tech/projects/enigma/) in a separate 3–5 minute portfolio walkthrough. [Presentation details](assignments/04-ai-portfolio/README.md)
 
 [Assignment map](assignments/README.md) · [Portfolio selection](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) · [NEXT/NOW cover letter](assignments/05-resume-cover-letter/Assignment_4_Cover_Letter.pdf) · [Reflection](assignments/05-resume-cover-letter/Reflection.pdf)
 

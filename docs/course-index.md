@@ -1,6 +1,6 @@
 # Course index
 
-**Updated December 12, 2026** · [Current course requirements](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F#final-brightspace-submissions)
+**Updated December 13, 2026** · [Current course requirements](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F#final-brightspace-submissions)
 
 | Material | Version | Important content | Related work |
 | :--- | :--- | :--- | :--- |
@@ -23,9 +23,9 @@
 | [1 Final](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Standalone strategic plan, typically 1,000–1,500 words |
 | [3](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/03_Evaluating_Portfolio_Platforms.md) | Platform comparison, justification, portfolio outline and work samples |
 | [4](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04_Cover_Letter_Assignment.md) | One-page cover letter, target opportunity and 150-word reflection |
-| [4A](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) | 30-second pitch and one slide |
+| [4A](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) | [One slide](../assignments/04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) on Brightspace and a 30-second live introduction |
 | [5](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/05_Budgeting_as_%5Brofessional_Proactice_v2.md) | Standalone budget, scenario comparison and 300–500-word reflection |
-| [6](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/06_Online_Portfolio_and_Professional_Pitch.md) | Public portfolio URL and 3–5-minute live presentation |
+| [6](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/06_Online_Portfolio_and_Professional_Pitch.md) | [Portfolio URL](https://rayhanson.tech/) on Brightspace, [checkpoint response](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) and 3–5 minute live walkthrough |
 
 ## Changes and ambiguities
 

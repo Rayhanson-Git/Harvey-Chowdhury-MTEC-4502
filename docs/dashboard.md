@@ -15,18 +15,18 @@
 | 2 · Résumé development | Weeks 6–7 | One-page résumé and two-example analysis | Clear, relevant experience and measurable growth priorities | Submitted | [Résumé and analysis](../assignments/05-resume-cover-letter/README.md) |
 | 3 · Portfolio platforms | Weeks 7–8 | Compare 3–5 platforms, justify the selection and outline the site | Audience fit, cost, control and media support | Submitted | [Platform evaluation and portfolio outline](../assignments/03-portfolio-platforms/Assignment_3.pdf) |
 | 4 · Cover letter | Nov 18 draft | One page, 300–400 words, target opportunity and 150-word reflection | Role-specific evidence and professional presentation | Submitted | [NEXT/NOW cover letter and reflection](../assignments/05-resume-cover-letter/README.md#assignment-4) |
-| 4A · Elevator pitch | As scheduled | 30 seconds and one slide | Audience, value, proof and next step | Not started | [Prepare the pitch and slide](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) |
+| 4A · Elevator pitch | Final presentations | 30 seconds and one slide | Audience, value, proof and next step | Slide submitted. Live pitch pending. | [Enigma slide](../assignments/04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) |
 | 5 · Budget | Dec 2 | Resource budget and 300–500-word reflection | Research, calculations, scenario testing and trade-offs | Submitted | [Enigma MCP budget and reflection](../assignments/06-budgeting/README.md) |
-| 6 · Portfolio | Dec 16 | Public portfolio URL and 3–5-minute live pitch | Role, process, tools, results and professional direction | In progress | [Finish the portfolio and prepare the presentation](../assignments/04-ai-portfolio/README.md) |
+| 6 · Portfolio | Dec 16 | Public portfolio URL and 3–5 minute live pitch | Role, process, tools, results and professional direction | URL submitted. Live walkthrough pending. | [Portfolio and presentation details](../assignments/04-ai-portfolio/README.md) |
 
 ## Portfolio checkpoints
 
 | Date | Milestone | Record |
 | --- | --- | --- |
 | Nov 4 | Peer reviews | Comments posted on all eight classmates’ portfolios |
-| Nov 11 | Portfolio publication | [Live site](https://rayhanson.tech/) published. Add the self-evaluation, feedback response and revision evidence to [Discussion #9](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9). |
+| Nov 11 | Portfolio publication | [Live portfolio](https://rayhanson.tech/). I added the self-evaluation, feedback response and revision evidence to [Discussion #9](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) on December 13. |
 | Dec 9 | Pitch rehearsal | Scheduled in class |
-| Dec 16 | Final portfolio and course package | Submit the public URL and present one featured project |
+| Dec 16 | Final portfolio and course package | Present one featured project using the live site. |
 
 ## Submission record
 
@@ -41,4 +41,6 @@
 | 1 Final | Confirmed by December 12 | Brightspace |
 | 3 | [Final PDF](../assignments/03-portfolio-platforms/Assignment_3.pdf) · December 13 | Brightspace |
 | 4 | [Cover letter and reflection](../assignments/05-resume-cover-letter/README.md#assignment-4) · Confirmed December 13 | Brightspace |
+| 4A | [Elevator pitch slide](../assignments/04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) · December 13 | Brightspace |
 | 5 | [Budget workbook](../assignments/06-budgeting/Assignment_5_Enigma_Budget.xlsx) · [Reflection](../assignments/06-budgeting/Assignment_5_Reflection.pdf) · December 13 | GitHub only |
+| 6 | [Portfolio URL](https://rayhanson.tech/) · December 13 | Brightspace |
