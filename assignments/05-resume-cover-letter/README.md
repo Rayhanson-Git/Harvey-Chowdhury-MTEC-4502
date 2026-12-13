@@ -37,8 +37,13 @@ The final PDFs were checked for page count, readable layout, content consistency
 
 ## Assignment 4
 
-**Draft posted November 18, 2026** · [Cover letter](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/17) · [NEXT/NOW job posting](https://nextnowagency.com/careers/creative-technologist-ai) · [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04_Cover_Letter_Assignment.md)
+**Submitted to Brightspace · December 13, 2026**
 
-The letter targets the Creative Technologist AI position in Chicago. The draft contains 323 words. Replace the date placeholder, verify the one-page layout and include the job posting and a 150-word reflection on tailoring and revisions with the final letter.
+NEXT/NOW · Creative Technologist AI · Chicago, IL
+
+- [Cover letter (PDF)](Assignment_4_Cover_Letter.pdf)
+- [Reflection and target opportunity (PDF)](Reflection.pdf)
+
+[November 18 draft](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/17) · [NEXT/NOW job posting](https://nextnowagency.com/careers/creative-technologist-ai) · [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04_Cover_Letter_Assignment.md)
 
 [Assignment map](../README.md) · [Portfolio](https://rayhanson.tech/)
