@@ -1,10 +1,12 @@
 # Portfolio platforms
 
-Assignment 03 platform evaluation and selection notes.
+**Assignment 3 · Submitted**
 
-**Status:** In progress. [Platform selection and rationale](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) posted. The comparison matrix, 150-word justification, portfolio outline, 3–5 work samples and visual reference remain to be assembled.
+[Final platform evaluation and portfolio outline (PDF)](Assignment_3.pdf)
 
-[Assignment map](../README.md) · [Dashboard](../../docs/dashboard.md)
+I compared GitHub Pages, Vercel and Behance for [my portfolio](https://rayhanson.tech/). GitHub Pages hosts the main site, and Vercel hosts five creative coding projects. The PDF includes my 150-word justification, site outline, four featured projects and [Bruno Simon’s portfolio](https://bruno-simon.com/) as my visual reference.
+
+[Original platform discussion](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) · [Assignment map](../README.md) · [Dashboard](../../docs/dashboard.md)
 
 ## Instructor instructions and resources
 

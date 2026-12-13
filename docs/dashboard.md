@@ -1,6 +1,6 @@
 # Course dashboard
 
-**December 12, 2026** · [Course schedule](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/course-materials/MTEC_4502_Syllabus_2026F.md) · [Assignment files](../assignments/README.md) · [Final submissions](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F#final-brightspace-submissions)
+**December 13, 2026** · [Course schedule](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/course-materials/MTEC_4502_Syllabus_2026F.md) · [Assignment files](../assignments/README.md) · [Final submissions](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F#final-brightspace-submissions)
 
 | Assignment | Due date or checkpoint | Requirements | Rubric targets | Progress | Files or next step |
 | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | 1f · Critical reflection | Week 6 | Process record and 400–600-word reflection | Evidence, limitations and personal judgment | Submitted | [Reflection](../assignments/01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) |
 | 1 Final · Strategic plan | Final submission | One document, typically 1,000–1,500 words | Career direction, evidence, realistic actions and adaptation | Submitted | [Final PDF](../assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) |
 | 2 · Résumé development | Weeks 6–7 | One-page résumé and two-example analysis | Clear, relevant experience and measurable growth priorities | Submitted | [Résumé and analysis](../assignments/05-resume-cover-letter/README.md) |
-| 3 · Portfolio platforms | Weeks 7–8 | Compare 3–5 platforms, justify the selection and outline the site | Audience fit, cost, control and media support | In progress | [Complete the matrix and outline](../assignments/03-portfolio-platforms/README.md) |
+| 3 · Portfolio platforms | Weeks 7–8 | Compare 3–5 platforms, justify the selection and outline the site | Audience fit, cost, control and media support | Submitted | [Platform evaluation and portfolio outline](../assignments/03-portfolio-platforms/Assignment_3.pdf) |
 | 4 · Cover letter | Nov 18 draft | One page, 300–400 words, target opportunity and 150-word reflection | Role-specific evidence and professional presentation | Draft complete | [Finalize the NEXT/NOW letter and reflection](../assignments/05-resume-cover-letter/README.md#assignment-4) |
 | 4A · Elevator pitch | As scheduled | 30 seconds and one slide | Audience, value, proof and next step | Not started | [Prepare the pitch and slide](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) |
 | 5 · Budget | Dec 2 | Resource budget and 300–500-word reflection | Research, calculations, scenario testing and trade-offs | Not started | [Choose a scenario](../assignments/06-budgeting/README.md) |
@@ -39,3 +39,4 @@
 | 1e | November 11 | Brightspace |
 | 1f and 2 | Confirmed by December 12 | Brightspace |
 | 1 Final | Confirmed by December 12 | Brightspace |
+| 3 | [Final PDF](../assignments/03-portfolio-platforms/Assignment_3.pdf) · December 13 | Brightspace |

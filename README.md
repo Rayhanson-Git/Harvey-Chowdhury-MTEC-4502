@@ -20,7 +20,7 @@ This repository records my course work, project evidence, career decisions, and 
 
 ## Coursework
 
-Assignments 00, 1A–1F and [2](assignments/05-resume-cover-letter/README.md) are submitted. [Assignment 1 Final](assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) was submitted separately through Brightspace.
+Assignments 00, 1A–1F, [2](assignments/05-resume-cover-letter/README.md) and [3](assignments/03-portfolio-platforms/Assignment_3.pdf) are submitted. [Assignment 1 Final](assignments/01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) was submitted separately through Brightspace.
 
 [Assignment map](assignments/README.md) · [Portfolio selection](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) · [NEXT/NOW cover letter](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/17)
 

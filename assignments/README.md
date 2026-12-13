@@ -24,7 +24,7 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | 1f · Critical reflection | [Submitted files](01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted to Brightspace |
 | 1 Final · Strategic plan | [Final PDF](01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) and [assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Submitted to Brightspace |
 | 2 · Résumé development | [Résumé and analysis](05-resume-cover-letter/README.md) | Submitted to Brightspace |
-| 3 · Portfolio platforms | [Platform selection](03-portfolio-platforms/README.md) | In progress |
+| 3 · Portfolio platforms | [Platform evaluation and portfolio outline](03-portfolio-platforms/Assignment_3.pdf) | Submitted |
 | 4 · Cover letter | [NEXT/NOW letter](05-resume-cover-letter/README.md#assignment-4) | Draft complete · Posted November 18 |
 | 4A · Elevator pitch and single slide | [Assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/04a_Elevator_Pitch_and_Single_Slide.md) | Not started |
 | 5 · Professional budget | [Budget and reflection](06-budgeting/README.md) | Not started |
