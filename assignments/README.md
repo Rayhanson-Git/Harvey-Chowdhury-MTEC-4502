@@ -24,13 +24,13 @@ Folder numbers follow the student workspace template. Use the assignment numbers
 | 1f · Critical reflection | [Submitted files](01-career-strategy/01f-ai-collaboration-analysis-and-critical-reflection/README.md) | Submitted to Brightspace |
 | 1 Final · Strategic plan | [Final PDF](01-career-strategy/01-final-strategic-plan/Assignment_1_Final.pdf) and [assignment brief](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/blob/main/assignments/01final_Strategic_Plan.md) | Submitted to Brightspace |
 | 2 · Résumé development | [Résumé and analysis](05-resume-cover-letter/README.md) | Submitted to Brightspace |
-| 3 · Portfolio platforms | [Platform evaluation and portfolio outline](03-portfolio-platforms/Assignment_3.pdf) | Submitted |
+| 3 · Portfolio platforms | [Platform evaluation and portfolio outline](03-portfolio-platforms/Assignment_3.pdf) | Completed |
 | 4 · Cover letter | [NEXT/NOW cover letter and reflection](05-resume-cover-letter/README.md#assignment-4) | Submitted to Brightspace |
-| 4A · Elevator pitch and single slide | [Enigma introduction (PDF)](04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) | Slide submitted to Brightspace. Live pitch pending. |
+| 4A · Elevator pitch and single slide | [Enigma introduction (PDF)](04-ai-portfolio/Harvey_Chowdhury_Elevator_Pitch.pdf) | Slide submitted to Brightspace. Pitch materials complete. |
 | 5 · Professional budget | [Budget and reflection](06-budgeting/README.md) | Submitted on GitHub |
-| 6 · Portfolio and presentation | [Live site](https://rayhanson.tech/) and [portfolio discussion](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) | URL submitted to Brightspace. Live walkthrough pending. |
+| 6 · Portfolio and presentation | [Live site](https://rayhanson.tech/) and [portfolio discussion](https://github.com/entertainmenttechnology/Smith-MTEC4502-2026F/discussions/9) | URL submitted to Brightspace. Walkthrough materials complete. |
 
-See the [dashboard](../docs/dashboard.md) for next actions and the submission record.
+See the [dashboard](../docs/dashboard.md) for the presentation schedule and submission record.
 
 ## Course workflow links
 
