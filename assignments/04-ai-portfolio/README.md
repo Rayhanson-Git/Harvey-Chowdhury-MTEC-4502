@@ -1,6 +1,6 @@
 # Portfolio and presentations
 
-I submitted the slide and the portfolio URL through their separate Brightspace links on December 13, 2026. Both live presentations are pending.
+I submitted the slide and the portfolio URL through their separate Brightspace links on December 13, 2026. **Presentation materials complete.** The live pitch and walkthrough are scheduled for December 16.
 
 ## Assignment 4A · Elevator pitch
 
